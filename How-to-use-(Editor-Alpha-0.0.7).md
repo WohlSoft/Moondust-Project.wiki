@@ -1,5 +1,5 @@
 Don't forget download [SMBX Graphics pack](http://engine.wohlnet.ru/docs/_Important/SMBX_graphics.zip)
-and unpack it into "data" folder!
+and unpack it into the "data" folder!
 
 ![](http://wohlnet.ru/sentfile/Scr_2014.04.03_22-48-02-753.jpg)
 
