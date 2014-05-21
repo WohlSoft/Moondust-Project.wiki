@@ -1,7 +1,8 @@
 Don't forget to download [SMBX Graphics pack](http://engine.wohlnet.ru/docs/_Important/SMBX_graphics.zip)
 and unpack it into "(Game directory)/data" or else you will not be able to see anything!
 
-Also, if you want to hear level music, download the [SMBX Music pack](http://engine.wohlnet.ru/docs/Music/SMBX-music-hq-mp3-320.zip) and extract it into "(Game directory)/data/music"
+Also, if you want to hear level music, download the [SMBX Music pack](http://engine.wohlnet.ru/docs/Music/SMBX-music-hq-mp3-320.zip) and extract it into:
+"(Game directory)/data/music"
 
 ![](http://wohlnet.ru/sentfile/Scr_2014.04.03_22-48-02-753.jpg)
 
