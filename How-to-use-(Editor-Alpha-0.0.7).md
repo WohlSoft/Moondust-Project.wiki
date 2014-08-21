@@ -6,11 +6,11 @@ Also, if you want to hear level music, download the [SMBX Music pack](http://eng
 
 ![](http://wohlnet.ru/sentfile/Scr_2014.04.03_22-48-02-753.jpg)
 
-To start using the application, you must open an existing level or NPC file. Only .LVL (Level files) or .TXT (NPC configurations) can be opened right now, but .WLD (World file) support coming soon:
+To start using the application, you can create a new level, world map, or NPC configuration, by selecting "New" from the "File" menu:
 
 ![](http://wohlnet.ru/sentfile/Scr_2014.04.03_22-18-59-820.jpg)
 
-Select the file you want to open:
+Or, you can open an existing file by selecting "Open" from the "File" menu:
 
 ![](http://wohlnet.ru/sentfile/Scr_2014.04.03_22-19-18-019.jpg)
 
@@ -23,7 +23,7 @@ However, if the file is corrupt, you will see this error message:
 ![](http://wohlnet.ru/sentfile/Scr_2014.04.03_22-35-19-506.jpg)
 
 **_Note:_**
-You can drag & drop LVL/NPC files into application to open them, and you can have multiple documents open at the same time (in SMBX it impossible).
+You can drag & drop LVL/NPC/WLD files into application to open them, and you can have multiple documents open at the same time (in SMBX it impossible).
 
 **Editor workspace:**
 
