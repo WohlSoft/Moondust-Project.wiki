@@ -1,1 +1,1 @@
-Welcome to the PLatGEnWohl wiki!
+Welcome to the PGE Project wiki!
